@@ -7,24 +7,24 @@
 typedef struct {
     ElemType data[MaxSize];
     int top;//栈顶指针
-} SqStack;
+} Stack;
 
-void InitStack(SqStack &S) {
+void InitStack(Stack &S) {
     S.top = -1;
 }
 
-bool StackEmpty(SqStack &S) {
+bool StackEmpty(Stack &S) {
     return S.top == -1;
 }
 
-bool Push(SqStack &S, ElemType e) {
+bool Push(Stack &S, ElemType e) {
     if (S.top == MaxSize - 1) 
         return false;//栈满检查
     S.data[++S.top] = e;//先加再赋值，top始终指向栈顶元素
     return true;
 }
 
-bool Pop(SqStack &S, ElemType &e) {
+bool Pop(Stack &S, ElemType &e) {
     if (S.top == -1) 
         return false;//栈空检查
 
@@ -33,7 +33,7 @@ bool Pop(SqStack &S, ElemType &e) {
 }
 
 
-bool GetTop(SqStack &S, ElemType &e) {
+bool GetTop(Stack &S, ElemType &e) {
     if (S.top == -1)
         return false;
     e = S.data[S.top];
@@ -41,7 +41,7 @@ bool GetTop(SqStack &S, ElemType &e) {
 }
 
 int main() {
-    SqStack S;
+    Stack S;
     InitStack(S);
     Push(S,1);
     Push(S,2);
@@ -56,6 +56,7 @@ int main() {
     printf("%d\n",[&](int e){Pop(S,e);return e;}(0));
     printf("%d\n",[&](int e){Pop(S,e);return e;}(0));
     printf("%d\n",[&](int e){Pop(S,e);return e;}(0));
+
 
 
     return 0;

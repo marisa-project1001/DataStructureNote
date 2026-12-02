@@ -13,20 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 线性表.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2 线性表"
-            }
-          },
-          {
-            "id": "c37dbd674918663b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "3 栈、队列和数组.md",
                 "mode": "source",
                 "source": false
@@ -78,8 +64,7 @@
               "title": "OC | 检查2.01题目代码"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,22 +241,21 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "c37dbd674918663b",
+  "active": "a6201d393ece421d",
   "lastOpenFiles": [
-    "_tmp_25048_112f667c",
     "3 栈、队列和数组.md",
-    "新建 文本文档.txt",
-    "_tmp_22184_2d0cec20",
-    "2 线性表.md",
-    "src/数据结构源码/linearList/Stack.exe",
-    "_tmp_476_24bcde7c",
-    "src/数据结构源码/linearList/Stack.cpp",
-    "src/Stack.cpp",
-    "src/数据结构源码/linearList/singleLinkList.cpp",
-    "src/数据结构源码/linearList/sequentialList.cpp",
-    "src/数据结构源码/linearList/DoublyLinkList.cpp",
-    "src/数据结构源码/linearList/CircularLinkList.cpp",
+    "_tmp_9112_205e3010",
     "1 绪论.md",
+    "src/数据结构源码/linearList/LinkStack.exe",
+    "_tmp_14412_320c3244",
+    "src/数据结构源码/linearList/LinkStack.cpp",
+    "2 线性表.md",
+    "_tmp_29076_322092ac",
+    "_tmp_4056_208ae240",
+    "_tmp_24860_0975b828",
+    "_tmp_24900_143a3a90",
+    "_tmp_25204_3411d5e4",
+    "_tmp_11944_27805ae4",
     "README.md",
     "2026-10-07.md",
     "未命名.canvas",
