@@ -212,10 +212,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ecf3ebec7fbc9646",
+  "active": "ec8aa6a8ee3a6a10",
   "lastOpenFiles": [
-    "2 线性表.md",
+    "src/2/2.01.cpp",
+    "src/2/2.01",
+    "src/2",
+    "src",
+    "新建文件夹",
     "1 绪论.md",
+    "2 线性表.md",
+    "README.md",
     "2026-10-07.md",
     "未命名.canvas",
     "未命名.base",
