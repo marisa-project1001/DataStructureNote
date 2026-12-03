@@ -60,7 +60,7 @@
                 }
               },
               "pinned": true,
-              "icon": "terminal:tab-app-opencode",
+              "icon": "terminal:tab-bezel",
               "title": "OC | 检查2.01题目代码"
             }
           }
@@ -126,7 +126,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8bcadf33da052271",
@@ -243,19 +244,20 @@
   },
   "active": "a6201d393ece421d",
   "lastOpenFiles": [
+    "_tmp_26004_1b2d6b38",
+    "_tmp_7164_082bc5c0",
     "3 栈、队列和数组.md",
+    "_tmp_13708_113c5b48",
+    "src/数据结构源码/linearList/linkQueue.exe",
+    "src/数据结构源码/linearList/linkQueue.cpp",
+    "_tmp_4148_38d8592c",
+    "_tmp_26140_2b19bb28",
+    "src/数据结构源码/linearList/sqQueue.exe",
+    "src/数据结构源码/linearList/sqQueue.cpp",
+    "src/数据结构源码/linearList/queue.cpp",
     "_tmp_9112_205e3010",
     "1 绪论.md",
-    "src/数据结构源码/linearList/LinkStack.exe",
-    "_tmp_14412_320c3244",
-    "src/数据结构源码/linearList/LinkStack.cpp",
     "2 线性表.md",
-    "_tmp_29076_322092ac",
-    "_tmp_4056_208ae240",
-    "_tmp_24860_0975b828",
-    "_tmp_24900_143a3a90",
-    "_tmp_25204_3411d5e4",
-    "_tmp_11944_27805ae4",
     "README.md",
     "2026-10-07.md",
     "未命名.canvas",
