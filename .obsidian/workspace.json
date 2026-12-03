@@ -60,7 +60,7 @@
                 }
               },
               "pinned": true,
-              "icon": "terminal:tab-bezel",
+              "icon": "terminal:tab-app-opencode",
               "title": "OC | 检查2.01题目代码"
             }
           }
@@ -126,8 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "8bcadf33da052271",
@@ -244,18 +243,23 @@
   },
   "active": "a6201d393ece421d",
   "lastOpenFiles": [
+    "栈的应用.md",
+    "3 栈、队列和数组.md",
+    "_tmp_5384_2e863de0",
+    "assets/栈的应用/01-括号匹配.png",
+    "assets/栈的应用/05-双栈求值.png",
+    "assets/栈的应用/04-后缀求值顺序.png",
+    "assets/栈的应用/03-中缀转后缀.png",
+    "assets/栈的应用/02-表达式三种形式.png",
+    "assets/栈的应用",
+    "assets",
+    "_tmp_8728_2cc03ce0",
+    "_tmp_15708_3a7a4a24",
     "_tmp_26004_1b2d6b38",
     "_tmp_7164_082bc5c0",
-    "3 栈、队列和数组.md",
     "_tmp_13708_113c5b48",
     "src/数据结构源码/linearList/linkQueue.exe",
     "src/数据结构源码/linearList/linkQueue.cpp",
-    "_tmp_4148_38d8592c",
-    "_tmp_26140_2b19bb28",
-    "src/数据结构源码/linearList/sqQueue.exe",
-    "src/数据结构源码/linearList/sqQueue.cpp",
-    "src/数据结构源码/linearList/queue.cpp",
-    "_tmp_9112_205e3010",
     "1 绪论.md",
     "2 线性表.md",
     "README.md",
